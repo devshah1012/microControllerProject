@@ -54,12 +54,31 @@ This repository contains sample source code examples for the 8052 microcontrolle
    - Timer 0 for LED control
    - Timer 1 for UART baud rate generation
 
+### 11. **11_Stepper_Motor_Driver.c**
+   - Basic stepper motor control
+   - Full step and half step modes
+   - Direction and speed control via buttons
+   - Wave drive and two-phase drive sequences
+
+### 12. **12_Stepper_Motor_Timer.c**
+   - Stepper motor control using Timer 0 interrupt
+   - Precise timing for motor steps
+   - Button-based direction and speed control
+   - Non-blocking operation
+
+### 13. **13_Stepper_Motor_Advanced.c**
+   - Advanced stepper motor driver with position control
+   - Speed ramping (acceleration/deceleration)
+   - Multiple step modes (Wave, Full Step, Half Step)
+   - Position tracking and absolute positioning
+   - Move to specific position or relative steps
+
 ## Hardware Requirements
 
 - 8052 microcontroller (or compatible 8051 family)
 - Crystal oscillator (typically 11.0592MHz or 12MHz)
 - Basic components: LEDs, resistors, buttons, etc.
-- Optional: LCD display, 7-segment display, ADC chip, etc.
+- Optional: LCD display, 7-segment display, ADC chip, stepper motor, etc.
 
 ## Compilation
 
@@ -86,6 +105,8 @@ sdcc -mmcs51 --model-large filename.c
 - **P3.1**: LCD EN pin
 - **P3.2**: Button input / INT0
 - **P3.0-P3.1**: UART (TXD, RXD)
+- **P1.0-P1.3**: Stepper motor coils (examples 11-13)
+- **P3.2-P3.3**: Control buttons for stepper motor
 
 ## Notes
 
